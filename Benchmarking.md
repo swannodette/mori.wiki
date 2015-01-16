@@ -61,4 +61,22 @@ time(function() {
         l = l.push(i);
     }
 }, 1);
+
+// ~80ms
+time(function() {
+    var v = m.mutable.thaw(m.vector());
+    for(var i = 0 ; i < 1000000; i++) {
+        v = m.mutable.conj.f2(v, i);
+    }
+    v = m.mutable.freeze(v);
+}, 1);
+
+// ~500ms
+time(function() {
+    var l = Immutable.List().asMutable();
+    for(var i = 0 ; i < 1000000; i++) {
+        l = l.push(i);
+    }
+    l.asImmutable();
+}, 1);
 ```
