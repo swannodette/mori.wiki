@@ -54,7 +54,7 @@ time(function() {
     }
 }, 1);
 
-// ~3000ms
+// ~2500ms
 time(function() {
     var l = Immutable.List();
     for(var i = 0 ; i < 1000000; i++) {
