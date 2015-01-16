@@ -45,7 +45,6 @@ time(function() {
         }
     }
 }, 1);
-```
 
 // ~390ms
 time(function() {
@@ -62,3 +61,4 @@ time(function() {
         l = l.push(i);
     }
 }, 1);
+```
