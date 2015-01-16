@@ -1,4 +1,4 @@
-Mori now provides an API suitable for benchmarking its persistent data structure from plain JavaScript. Operations like `mori.assoc` are variadic and must internally dispatch to the correct arity handler through the length of `arguments`, the overheads incurred are very measurable. In ClojureScript removing this overhead is performed statically via the compiler, however this cannot be automated for JavaScript consumers. To eliminate this overhead Mori now supports direct invocation of function arities by exporting a simple direct api.
+Mori now provides an API suitable for benchmarking its persistent data structure from plain JavaScript. Operations like `mori.assoc` are variadic and internally dispatch to the correct arity handler through the length of `arguments`, the overheads incurred are very measurable. In ClojureScript removing this overhead is performed statically via the compiler, however this cannot be automated for JavaScript consumers. To eliminate this overhead Mori now supports direct invocation of function arities by exporting a simple direct api.
 
 ```js
 var m = require("mori"),
