@@ -10,6 +10,8 @@ m.assoc.f3(h, "foo", "bar"); // direct
 
 The convention is simply `fN` where `N` is some integer representing the arity. Note some functions only have a single defined arity and a `fN` direct invocation will not be available.
 
+Note calling into Mori still has overheads likely not to be present in JavaScript persistent data structure libraries: factory functions copy arguments into an array and wrap in immutable data structure, and critical entry points like `nth` and `get` invoke a series of invariant checks, type checks, and a custom polymorphic dispatch.
+
 Here is a complete example with Mori and Immutable.js
 
 ```js
