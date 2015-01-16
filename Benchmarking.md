@@ -12,7 +12,7 @@ The convention is simply `fN` where `N` is some integer representing the arity. 
 
 Note calling into Mori still has overheads likely not to be present in JavaScript persistent data structure libraries: factory functions copy arguments into an array and wrap in immutable data structure, and critical entry points like `nth` and `get` invoke a series of invariant checks, type checks, and a custom polymorphic dispatch.
 
-Here is a complete example with Mori and Immutable.js
+Here is a complete example comparing Mori using the direct API and Immutable.js:
 
 ```js
 var m = require("mori"),
