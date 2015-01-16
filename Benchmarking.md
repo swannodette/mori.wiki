@@ -46,7 +46,7 @@ time(function() {
     }
 }, 1);
 
-// ~390ms
+// ~330ms
 time(function() {
     var v = m.vector();
     for(var i = 0 ; i < 1000000; i++) {
