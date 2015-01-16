@@ -8,7 +8,7 @@ m.assoc(h, "foo", "bar"); // indirect
 m.assoc.f3(h, "foo", "bar"); // direct
 ```
 
-The convention is simply `fN` where N is some integer representing the arity. Note some function only have a single defined arity and a `fN` direct invocation will not be available.
+The convention is simply `fN` where `N` is some integer representing the arity. Note some functions only have a single defined arity and a `fN` direct invocation will not be available.
 
 Here is a complete example with Mori and Immutable.js
 
